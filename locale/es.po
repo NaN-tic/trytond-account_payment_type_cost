@@ -32,3 +32,7 @@ msgid ""
 "invoices."
 msgstr ""
 "Márquelo para crear una línea con el coste/descuento para este tipo de pago."
+
+msgctxt "view:account.payment.type:"
+msgid "Costs"
+msgstr "Costes"

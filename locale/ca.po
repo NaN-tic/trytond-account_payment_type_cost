@@ -33,3 +33,7 @@ msgid ""
 msgstr ""
 "Marqueu-ho per crear una línea amb el cost/descompte per aquest tipus de "
 "pagament."
+
+msgctxt "view:account.payment.type:"
+msgid "Costs"
+msgstr "Costos"
